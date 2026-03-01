@@ -1,0 +1,14 @@
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\bin\Debug\net8.0\VmAgentRecorder.exe
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\bin\Debug\net8.0\VmAgentRecorder.deps.json
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\bin\Debug\net8.0\VmAgentRecorder.runtimeconfig.json
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\bin\Debug\net8.0\VmAgentRecorder.dll
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\bin\Debug\net8.0\VmAgentRecorder.pdb
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\VmAgentRecorder.GeneratedMSBuildEditorConfig.editorconfig
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\VmAgentRecorder.AssemblyInfoInputs.cache
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\VmAgentRecorder.AssemblyInfo.cs
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\VmAgentRecorder.csproj.CoreCompileInputs.cache
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\VmAgentRecorder.dll
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\refint\VmAgentRecorder.dll
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\VmAgentRecorder.pdb
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\VmAgentRecorder.genruntimeconfig.cache
+E:\LiveKitPOC\VmAgent\VmAgentRecorder\obj\Debug\net8.0\ref\VmAgentRecorder.dll

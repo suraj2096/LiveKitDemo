@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "VmAgentRecorder": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

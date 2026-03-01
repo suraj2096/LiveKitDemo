@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "p5uLZLdfKu0=",
+  "success": true,
+  "projectFilePath": "E:\\LiveKitPOC\\VmAgent\\VmAgentRecorder\\VmAgentRecorder.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\client1\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\microsoft.visualstudio.azure.containers.tools.targets.1.21.0.nupkg.sha512"
+  ],
+  "logs": []
+}

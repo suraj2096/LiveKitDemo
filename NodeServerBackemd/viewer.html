@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LiveKit Viewer</title>
+  <script src="https://unpkg.com/livekit-client/dist/livekit-client.umd.js"></script>
+</head>
+<body>
+
+<input id="roomInput" value="machine-1" />
+<button onclick="joinRoom()">Join</button>
+
+<h3>Remote Videos:</h3>
+<div id="videos"></div>
+
+<script>
+let room;
+
+async function joinRoom() {
+  const roomName = document.getElementById("roomInput").value;
+
+  const res = await fetch(`http://localhost:3000/getToken?identity=viewer&room=${roomName}`);
+  const data = await res.json();
+  const token = data.token;
+
+  room = new LivekitClient.Room({
+    adaptiveStream: true,
+  });
+
+  // 🔥 This is important
+  room.on(LivekitClient.RoomEvent.TrackSubscribed, (track, publication, participant) => {
+    console.log("Track subscribed from:", participant.identity);
+
+    if (track.kind === "video") {
+      const video = track.attach();
+      video.autoplay = true;
+      video.playsInline = true;
+      video.controls = true;
+      video.style.width = "800px";
+      document.getElementById("videos").appendChild(video);
+    }
+  });
+
+  // Connect with autoSubscribe true
+  await room.connect("ws://localhost:7880", token, {
+    autoSubscribe: true
+  });
+
+  console.log("Connected to room");
+}
+</script>
+
+</body>
+</html>

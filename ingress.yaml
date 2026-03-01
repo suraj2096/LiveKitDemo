@@ -1,0 +1,10 @@
+log_level: info
+
+api:
+  key: devkey
+  secret: supersecretkey123456789012345
+
+ws_url: ws://livekit:7880
+
+redis:
+  address: redis:6379
